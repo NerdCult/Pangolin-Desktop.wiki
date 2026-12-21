@@ -67,7 +67,7 @@ logging.basicConfig(
     filemode='w',
 )
 
-# Keep logging alive across NiceGUI shutdown
+# Keep logging alive across dependencies that call logging.shutdown()
 logging.shutdown = lambda *args, **kwargs: None
 
 def run() -> None:
