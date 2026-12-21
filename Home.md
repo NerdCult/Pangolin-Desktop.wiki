@@ -9,6 +9,7 @@ Additionally, some UI customization can be done by editing the resource files co
 ## Requirements
 
 - Python >= 3.14
+- [Pangolin AI Agentic library](https://github.com/NerdCult/pangolin-agent) (repo version)
 - [`pangolin-app-core`](https://github.com/your-org/pangolin-app-core) (repo version)
 - [`nicegui`](https://pypi.org/project/nicegui/) >= 1.4
 
