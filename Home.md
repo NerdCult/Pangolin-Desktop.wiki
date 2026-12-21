@@ -1,6 +1,8 @@
 # Pangolin Desktop
 
-A desktop chat interface for the [Pangolin AI Agentic library](https://github.com/NerdCult/pangolin-agent) and the [Pangolin App Core library](https://github.com/NerdCult/pangolin-app-core), built with [NiceGUI](https://nicegui.io/). Runs in your browser as a local web app, with support for multiple LLM providers, custom tools, skills, memory, guardrails, and text-to-speech. Using Pangolin App Core provides support for custom implementations of the Pangolin Agent components. Additionally, some UI customization can be done by editing the resource files copied to where you run the app from (style.css, script.js, background.jpg, and icon.ico)
+A desktop chat interface for the [Pangolin AI Agentic library](https://github.com/NerdCult/pangolin-agent) and the [Pangolin App Core library](https://github.com/NerdCult/pangolin-app-core), built with [NiceGUI](https://nicegui.io/). Runs in your browser as a local web app, with support for multiple LLM providers, custom tools, skills, memory, guardrails, and text-to-speech. Using Pangolin App Core provides support for custom implementations of the Pangolin Agent components. 
+
+Additionally, some UI customization can be done by editing the resource files copied to where you run the app from (style.css, script.js, background.jpg, and icon.ico)
 
 ## Requirements
 
